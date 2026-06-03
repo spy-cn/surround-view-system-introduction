@@ -35,11 +35,11 @@ class FisheyeCameraModel(object):
 
         scale_xy = fs.getNode("scale_xy").mat()
         if scale_xy is not None:
-            self.scale_xy = scale_xy
+            self.scale_xy = scale_xy.flatten()
 
         shift_xy = fs.getNode("shift_xy").mat()
         if shift_xy is not None:
-            self.shift_xy = shift_xy
+            self.shift_xy = shift_xy.flatten()
 
         project_matrix = fs.getNode("project_matrix").mat()
         if project_matrix is not None:
